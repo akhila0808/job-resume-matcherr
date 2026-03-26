@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Matcher</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f4f4;
+            text-align: center;
+            padding: 50px;
+        }
+        form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            display: inline-block;
+        }
+        textarea {
+            width: 300px;
+            height: 100px;
+        }
+        button {
+            padding: 10px 20px;
+            background: blue;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: darkblue;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>AI Resume Matcher</h1>
+
+    <form action="/match" method="post" enctype="multipart/form-data">
+
+        <label><b>Upload Resume (PDF/DOCX):</b></label><br><br>
+        <input type="file" name="resume" required><br><br>
+
+        <label><b>Enter Job Description:</b></label><br><br>
+        <textarea name="job_description" required></textarea><br><br>
+
+        <button type="submit">Match Resume</button>
+
+    </form>
+
+</body>
+</html>
